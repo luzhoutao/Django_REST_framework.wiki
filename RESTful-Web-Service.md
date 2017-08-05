@@ -189,6 +189,6 @@ REST推荐一个一致的接口，同时HTTP提供了一致的接口。但是，
 ![](https://github.com/luzhoutao/Django_REST_framework/blob/master/Rest_Tutorial_Images/document.jpg)
 
 
-总结：
+## 总结：
 
 RESTful提供了一种轻量的Web服务设计原则，同时HTTP又提供了很好的特点来满足一个RESTful服务的要求，比如一致的接口和缓存。但是还是需要开发人员理解这些基本的概念来开发出一套规范的RESTful接口。RESTful框架的核心在于资源的表示，资源的定位，资源的请求和传递；对于良好的设计和使用规范，要求有一套统一的接口以及无状态的请求，还有类似索引网页的资源间相互链接；最后还可以利用缓存在改善获取资源的性能。
