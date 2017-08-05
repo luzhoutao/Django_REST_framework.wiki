@@ -1,5 +1,3 @@
-# 关于RESTful Web Service：简介[Translated]
-
 See Original [English Page](http://www.drdobbs.com/web-development/restful-web-services-a-tutorial/240169069?pgno=1)!
 
 随着REST已经成为大部分Web和移动APP的缺省，接触并了解一些基础知识成为了必须。
